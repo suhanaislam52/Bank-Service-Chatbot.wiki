@@ -1,0 +1,1 @@
+[📅 Weekly Progress Report (PDF) – Right click & “Save link as…”](https://github.com/suhanaislam52/Bank-Service-Chatbot/raw/main/Weekly%20Progress%20Report/CSE299.8_Weekly_Progress_Report_by_Group07.pdf)
